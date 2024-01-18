@@ -29,6 +29,7 @@ Because this is a template, this repository has a lot of example values that nee
 
 * Replace all references of `YourThunderstoreTeam` and `Template` in the code:
 
+
 | File                                                                                                                 | Lines                                                               | Description                                       | Value                                                                        |
 |----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------|------------------------------------------------------------------------------|
 | [Common.props](https://github.com/Distractic/LethalCompanyTemplate/blob/main/Common.props)                           | Find the `<RootNamespace>YourThunderstoreTeam</RootNamespace>` line | Namespace of the plugin                           | The name of the [Thunderstore team](https://thunderstore.io/settings/teams/) |
@@ -36,6 +37,4 @@ Because this is a template, this repository has a lot of example values that nee
 | [Test project](https://github.com/Distractic/LethalCompanyTemplate/tree/main/Test)                                   | Find the `namespace YourThunderstoreTeam...` lines                  | Import of the project's files                     | The name of the namespace                                                    |
 | [README.md](https://github.com/Distractic/LethalCompanyTemplate/blob/main/README.md)                                 | Find the `# Template` line                                          | Presentation that will be visible on Thunderstore | The name of the plugin                                                       |
 | [LethalCompanyTemplate.sln](https://github.com/Distractic/LethalCompanyTemplate/blob/main/LethalCompanyTemplate.sln) | Find the word `Template`                                            | Name of the plugin project folder                 | The name of the plugin                                                       | 
-| [LethalCompanyTemplate.sln](https://github.com/Distractic/LethalCompanyTemplate/blob/main/LethalCompanyTemplate.sln) | Name of the file                                                    | Name of the solution                              | The name of your repository                                                  | 
-
-
+| [LethalCompanyTemplate.sln](https://github.com/Distractic/LethalCompanyTemplate/blob/main/LethalCompanyTemplate.sln) | Name of the file                                                    | Name of the C# solution                           | The name of your repository                                                  | 
