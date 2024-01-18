@@ -1,10 +1,8 @@
-# How to create a plugin
-
-## Create repository
+# Create repository
 
 On the [home page](https://github.com/Distractic/LethalCompanyTemplate) of this repository, you can click on the button `Use this template`.
 
-## Create a Thunderstore team
+# Create a Thunderstore team
 
 > [!Note]
 > This step is only necessary if you want to publish your plugin.
@@ -13,7 +11,7 @@ If you don't have a [Thunderstore team](https://thunderstore.io/settings/teams/)
 
 The team's name will be used as `namespace` for your plugin code.
 
-## Change the template values
+# Change the template values
 
 Because this is a template, this repository has a lot of example values that need to be replaced.
 
@@ -29,7 +27,7 @@ Because this is a template, this repository has a lot of example values that nee
 
 * Replace the [icon](https://github.com/Distractic/LethalCompanyTemplate/blob/main/icon.png) file to set the image of your plugin on Thunderstore. The image must have a size of **256x256px**.
 
-* Replace all references about `YourThunderstoreTeam` and `Template` in the code:
+* Replace all references of `YourThunderstoreTeam` and `Template` in the code:
 
 | File                                                                                                                 | Lines                                                               | Description                                       | Value                                                                        |
 |----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------|------------------------------------------------------------------------------|
