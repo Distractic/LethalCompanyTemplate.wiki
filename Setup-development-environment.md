@@ -33,30 +33,33 @@ The build configuration properties are findable in the `PropertyGroup` section o
 
 ## Common
 
-The common build configuration is defined in the [Common.props](https://github.com/Distractic/LethalCompanyTemplate/blob/main/Common.props) file.
-It's applied to [Template](https://github.com/Distractic/LethalCompanyTemplate/tree/main/Template) and [Test](https://github.com/Distractic/LethalCompanyTemplate/tree/main/Test) projects.
+The common build configuration is defined in
+the [Common.props](https://github.com/Distractic/LethalCompanyTemplate/blob/main/Common.props) file.
+It's applied to [Template](https://github.com/Distractic/LethalCompanyTemplate/tree/main/Template)
+and [Test](https://github.com/Distractic/LethalCompanyTemplate/tree/main/Test) projects.
 
-| Property        | Description                                       |
-|-----------------|---------------------------------------------------|
-| GameDir         | The directory where the game is installed.        |
-| PluginGameDir   | The directory where the plugins are installed.    |
-| AssemblyGameDir | The directory where the assemblies are installed. |
-| GameExe         | The name of the game executable.                  |
+| Property        | Description                                      |
+|-----------------|--------------------------------------------------|
+| GameDir         | The directory where the game is installed        |
+| PluginGameDir   | The directory where the plugins are installed    |
+| AssemblyGameDir | The directory where the assemblies are installed |
+| GameExe         | The name of the game executable                  |
 
 ## Plugin
 
 > [!Note]
 > The configuration inherits from the [common configuration](#common).
 
-The plugin build configuration is defined in the [Template.csproj](https://github.com/Distractic/LethalCompanyTemplate/blob/main/Template/Template.csproj) file.
+The plugin build configuration is defined in
+the [Template.csproj](https://github.com/Distractic/LethalCompanyTemplate/blob/main/Template/Template.csproj) file.
 It's applied only to [Template](https://github.com/Distractic/LethalCompanyTemplate/blob/main/Template) projects.
 
-| Property                     | Description                                                                                                                                                |
-|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| NumberOfClients              | The number of clients to launch when the project is built.                                                                                                 |
-| DelayBetweenClientsInSeconds | The delay between the start of each client. This is recommended to be between 5 and 10 seconds to avoid problem with BepInEx terminal and auto-start mods. |
-| StartGame                    | If true, the clients will be started when the project is built.                                                                                            |
-| BuildThunderstorePackage     | If true, the Thunderstore package is built when the project is built.                                                                                      |
+| Property                     | Description                                                                                                                                               |
+|------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| NumberOfClients              | The number of clients to launch when the project is built                                                                                                 |
+| DelayBetweenClientsInSeconds | The delay between the start of each client. This is recommended to be between 5 and 10 seconds to avoid problem with BepInEx terminal and auto-start mods |
+| StartGame                    | If true, the clients will be started when the project is built                                                                                            |
+| BuildThunderstorePackage     | If true, the Thunderstore package is built when the project is built                                                                                      |
 
 # Simplify in-game test
 
