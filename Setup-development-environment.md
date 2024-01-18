@@ -56,6 +56,7 @@ It's applied only to [Template](https://github.com/Distractic/LethalCompanyTempl
 | NumberOfClients              | The number of clients to launch when the project is built.                                                                                                 |
 | DelayBetweenClientsInSeconds | The delay between the start of each client. This is recommended to be between 5 and 10 seconds to avoid problem with BepInEx terminal and auto-start mods. |
 | StartGame                    | If true, the clients will be started when the project is built.                                                                                            |
+| BuildThunderstorePackage     | If true, the Thunderstore package is built when the project is built.                                                                                      |
 
 # Simplify in-game test
 
