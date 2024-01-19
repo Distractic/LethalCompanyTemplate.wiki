@@ -6,7 +6,7 @@ This wiki lets you understand how to create a plugin using this template.
 
 The [Template](https://github.com/Distractic/LethalCompanyTemplate/tree/main/Template) project is the plugin. It can be built to test it locally or publish it on Thunderstore.
 
-- Only create a DLL of the plugin to test locally.
+- Create a DLL of the plugin to test locally.
 - Create a Thunderstore package to publish on Thunderstore.
 - Move the plugin and start the game automatically to test it on your computer.
 
