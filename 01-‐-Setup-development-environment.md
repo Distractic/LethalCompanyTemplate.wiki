@@ -27,6 +27,12 @@ dotnet new globaljson --sdk-version 7.0.405
 A new [global.json](https://learn.microsoft.com/en-us/dotnet/core/tools/global-json) file is created to set the SDK
 version to use.
 
+# Tools
+
+You need to install the following tools to use the project:
+
+- [Netcode Patcher](https://github.com/EvaisaDev/UnityNetcodePatcher): `dotnet tool install -g evaisa.netcodepatcher.cli`
+
 # Configuration
 
 The build configuration properties are findable in the `PropertyGroup` section of the files.
