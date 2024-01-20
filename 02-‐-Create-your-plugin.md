@@ -2,7 +2,7 @@
 
 On this repository's [home page](https://github.com/Distractic/LethalCompanyTemplate), you can click on the `Use this template` button.
 
-## Change configuration
+## Settings
 
 > [!Important]
 > We're using [release-please](https://github.com/google-github-actions/release-please-action) to automatize the release of the project.
