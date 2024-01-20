@@ -2,7 +2,7 @@
 
 We're using [release-please](https://github.com/google-github-actions/release-please-action) to automatically detect the new version of your plugin according to the [commit message](https://github.com/googleapis/release-please#how-should-i-write-my-commits).
 
-When a commit is pushed on the `main` branch, the [GitHub Action](https://github.com/Distractic/LethalCompanyTemplate/blob/main/.github/workflows/release.yml) will analyze the commit and if necessary, create a new Pull Request to prepare the publication of the next version.
+When a commit is pushed on the `main` branch, the [Release GitHub Action](https://github.com/Distractic/LethalCompanyTemplate/blob/main/.github/workflows/release.yml) will analyze the commit and if necessary, create a new Pull Request to prepare the publication of the next version.
 
 >[!Note]
 >If no new Pull Request is created, you can verify:
@@ -18,4 +18,4 @@ The [CHANGELOG.md](https://github.com/Distractic/LethalCompanyTemplate/blob/main
 >[!Important]
 >In **Settings > Secrets and variables > Actions** you need to register a new secret with the name [THUNDERSTORE_AUTH_TOKEN](https://github.com/thunderstore-io/thunderstore-cli/wiki#authentication) to be able to publish on Thunderstore.
 
-When a new release is published, The [GitHub Action](https://github.com/Distractic/LethalCompanyTemplate/blob/main/.github/workflows/publish.yml) will be triggered and publish the built plugin on Thunderstore.
+When a new release is created, the `publish` part of the [Release GitHub Action](https://github.com/Distractic/LethalCompanyTemplate/blob/main/.github/workflows/release.yml) will be triggered, and the plugin will be built and uploaded on Thunderstore
