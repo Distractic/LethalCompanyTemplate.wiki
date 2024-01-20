@@ -1,13 +1,13 @@
 # Create repository
 
-On the [home page](https://github.com/Distractic/LethalCompanyTemplate) of this repository, you can click on the button `Use this template`.
+On this repository's [home page](https://github.com/Distractic/LethalCompanyTemplate), you can click on the `Use this template` button.
 
 ## Change configuration
 
 > [!Important]
 > We're using [release-please](https://github.com/google-github-actions/release-please-action) to automatize the release of the project.
 
-You need to enable `Allow GitHub Actions to create and approve pull requests` in **Settings > Actions > General** on your new repository.
+You must enable `Allow GitHub Actions to create and approve pull requests` in your new repository in **Settings > Actions > General**.
 
 # Create a Thunderstore team
 
@@ -16,11 +16,13 @@ You need to enable `Allow GitHub Actions to create and approve pull requests` in
 
 If you don't have a [Thunderstore team](https://thunderstore.io/settings/teams/), you can create a new one that will be the owner of your plugin.
 
-The team's name will be used as `namespace` for your plugin code.
+Your plugin code will use The team's name as `namespace`.
 
-# Change the template values
+# Change values
 
 Because this is a template, this repository has a lot of example values that need to be replaced.
+
+## Thunderstore
 
 * [thunderstore.toml](https://github.com/Distractic/LethalCompanyTemplate/blob/main/thunderstore.toml) is used to publish your plugin, so you to change:
 
@@ -34,6 +36,8 @@ Because this is a template, this repository has a lot of example values that nee
 
 * Replace the [icon](https://github.com/Distractic/LethalCompanyTemplate/blob/main/icon.png) file to set the image of your plugin on Thunderstore. The image must have a size of **256x256px**.
 
+## Project
+
 * Replace all references of `YourThunderstoreTeam` and `Template` in the code:
 
 
@@ -45,3 +49,9 @@ Because this is a template, this repository has a lot of example values that nee
 | [README.md](https://github.com/Distractic/LethalCompanyTemplate/blob/main/README.md)                                 | Find the `# Template` line                                          | Presentation that will be visible on Thunderstore | The name of the plugin                                                       |
 | [LethalCompanyTemplate.sln](https://github.com/Distractic/LethalCompanyTemplate/blob/main/LethalCompanyTemplate.sln) | Find the word `Template`                                            | Name of the plugin project folder                 | The name of the plugin                                                       | 
 | [LethalCompanyTemplate.sln](https://github.com/Distractic/LethalCompanyTemplate/blob/main/LethalCompanyTemplate.sln) | Name of the file                                                    | Name of the C# solution                           | The name of your repository                                                  | 
+
+## Changelog
+
+The [CHANGELOG.md](https://github.com/Distractic/LethalCompanyTemplate/blob/main/CHANGELOG.md) contains the log of changes for this template.
+
+You need to remove its content without deleting the file.
