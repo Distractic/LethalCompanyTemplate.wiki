@@ -2,6 +2,13 @@
 
 On the [home page](https://github.com/Distractic/LethalCompanyTemplate) of this repository, you can click on the button `Use this template`.
 
+## Change configuration
+
+> [!Important]
+> We're using [release-please](https://github.com/google-github-actions/release-please-action) to automatize the release of the project.
+
+You need to enable `Allow GitHub Actions to create and approve pull requests` in **Settings > Actions > General** on your new repository.
+
 # Create a Thunderstore team
 
 > [!Note]
