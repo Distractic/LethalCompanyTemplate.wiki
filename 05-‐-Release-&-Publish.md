@@ -16,6 +16,6 @@ The [CHANGELOG.md](https://github.com/Distractic/LethalCompanyTemplate/blob/main
 # Publish
 
 >[!Important]
->In **Settings > Secrets and variables > Actions** you need to register a new secret with the name [TCLI_AUTH_TOKEN](https://github.com/thunderstore-io/thunderstore-cli/wiki#authentication) to be able to publish on Thunderstore.
+>In **Settings > Secrets and variables > Actions** you need to register a new secret with the name [THUNDERSTORE_AUTH_TOKEN](https://github.com/thunderstore-io/thunderstore-cli/wiki#authentication) to be able to publish on Thunderstore.
 
 When a new release is published, The [GitHub Action](https://github.com/Distractic/LethalCompanyTemplate/blob/main/.github/workflows/publish.yml) will be triggered and publish the built plugin on Thunderstore.
